@@ -16,10 +16,10 @@
 </hr>
 <h4>Formación</h4>
 
-<p>Actualmente cursando el septimo semestre en la Universidad Tecnologica de la Mixteca en la carrera de ingenieria de computación.</p>
-<ul><li>Escuela primaria: <strong>Francisco Gonzales Bocanegra</strong></li>
- <li>Escuela secundaria: <strong>Técnica</strong></li>
-<li>Niños Herores, Santa Maria Atzompa</li>
+<p>Actualmente cursando el quinto semestre en la Universidad Tecnologica de la Mixteca en la carrera de ingenieria de computación.</p>
+<ul><li> primaria <strong>Francisco Gonzales Bocanegra</strong></li>
+ <li> secundaria <strong>Técnica  n° 186</strong></li>
+<li>Bachillerato <strong>CBTis n° 123</strong></li>
 </ul>
   </body>
 </htlm>
